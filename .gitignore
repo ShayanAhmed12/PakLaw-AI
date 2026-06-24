@@ -16,10 +16,7 @@ indexes/firms
 # Reports
 report/*.pdf
 
-# OS
-.DS_Store
-Thumbs.db
-
+# Test / coverage
 .pytest_cache/
 .coverage
 htmlcov/
@@ -28,6 +25,7 @@ nosetests.xml
 coverage.xml
 *.cover
 
+# Frontend / Node
 node_modules/
 .next/
 out/
@@ -42,6 +40,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# Logs / temp
 *.log
 logs/
 tmp/
@@ -51,3 +50,11 @@ temp/
 # backend nested data (same rules as root data/)
 backend/data/firms/
 backend/indexes/
+
+backend/
+frontend/
+core/
+
+# OS
+.DS_Store
+Thumbs.db
